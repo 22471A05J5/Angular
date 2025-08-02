@@ -1,0 +1,83 @@
+* {
+  border: 0;
+  padding: 0;
+  margin: 0;
+ }
+ h1 {
+  color: white;
+  text-align: center;
+  font-family: "Playfair Display", serif;
+  word-spacing: 5px;
+ }
+ h1,
+ h2 {
+  text-transform: uppercase;
+ }
+ 
+ .div1 {
+  background-image: url(https://img.freepik.com/premium-photo/stethoscope-pink-flower-with-pills-closeup-diagnostic-treatment-concept-woman-s-health-care_400481-336.jpg?size=626&ext=jpg);
+  height: 100vh;
+ }
+ p {
+  text-align: justify;
+ }
+ .div2 h2,
+ p {
+  padding: 0px;
+ }
+ .div4 h2,
+ p {
+  padding: 0px;
+ }
+ .div6 h2,
+ p {
+  padding: 0px;
+ }
+ .div2,
+ .div4,
+ .div6 {
+  margin: 40px;
+ }
+ .div3 {
+  background-image: url(https://img.pikbest.com/wp/202405/red-love-heart-background-showing-through-health-care-3d-rendering-of-hands-clasping-a-on-white-for-websites-and-banners_9838885.jpg!sw800);
+  height: 100vh;
+ }
+ h2,
+ p {
+  text-align: center;
+  color: rgb(21, 131, 131);
+ }
+ h2 {
+  padding-top: 6%;
+ }
+ .div5 {
+  background-image: url(https://wallpapers.com/images/hd/yoga-background-e6ooamotx30j3cby.jpg);
+  height: 100vh;
+ }
+ .div7 {
+  background-image: url(https://static.vecteezy.com/system/resources/previews/025/043/925/non_2x/orange-with-grapes-and-fruits-generative-ai-free-photo.jpg);
+  height: 100vh;
+ }
+ .div1,
+ .div2,
+ .div3,
+ .div4,
+ .div5,
+ .div6,
+ .div7 {
+  background-attachment: fixed;
+  background-size: cover;
+  background-position: center;
+  font-size: 20px;
+  font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+ }
+ .div1,
+ .div3,
+ .div5,
+ .div7 {
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+ }
+ 

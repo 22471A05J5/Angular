@@ -1,0 +1,11 @@
+body{
+    margin:0px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    font-family: Roboto, "Helvetica Neue", sans-serif;
+    width:100%;
+
+}
+
+html, body { height: 100%; }
+

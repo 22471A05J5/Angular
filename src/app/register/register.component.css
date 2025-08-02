@@ -1,0 +1,120 @@
+/* Ensure the register page container covers the entire viewport */
+:host {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 91.5vh;
+    width: 100%;
+    /*background-image: url('https://images.pexels.com/photos/159888/pexels-photo-159888.jpeg?auto=compress&cs=tinysrgb&w=600');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;*/
+    overflow : hidden; /*Prevent scrolling */
+    margin: 0; /* Remove any default margin */
+    padding: 0; /* Remove any default padding */
+}
+
+/* Style the registration container */
+.register-container {
+    width: 450px;
+    min-height: 500px;
+    height: auto;
+    border-radius: 5px;
+    margin: 2% auto;
+    box-shadow: 0 9px 50px hsla(20, 67%, 75%, 0.31);
+    padding: 2%;
+    margin-top: 50px;
+    background-color:black;
+}
+
+/* Style form groups */
+.form-group {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+    color:#c6c0c0;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+    width: 90%;
+    padding: 8px;
+    font-size: 16px;
+    border: none;
+    border-style: none;
+    border-radius: 4px;
+}
+
+/* Style the submit button */
+
+
+/* Style for paragraphs and links */
+p {
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+a {
+    cursor: pointer;
+    color: #007bff;
+}
+
+.message {
+    margin-bottom: 15px;
+    padding: 10px;
+    border-radius: 5px;
+    text-align: center;
+  }
+  
+  .message.success {
+    background-color: #d4edda;
+    color: #155724;
+  }
+  
+  .message.error {
+    background-color: #15af15;
+    color: white;
+  }
+  .button {
+    height: 100%;
+   width: 100%;
+   border-radius: 5px;
+   border: none;
+   color: rgb(197, 184, 184);
+   font-size: 18px;
+   font-weight: 500;
+   letter-spacing: 1px;
+   cursor: pointer;
+   transition: all 0.3s ease;
+   background: linear-gradient(135deg, #080808, #4d4c4e);
+   padding: 10px 20px;
+  }
+  button:hover{
+    /*transform: scale(0.99); */
+    background: linear-gradient(-135deg, #444546, #0e0d0e);
+    }
+
+    .user-details  input{
+        height: 25px;
+        width: 100%;
+        outline: none;
+        font-size: 16px;
+        border-radius: 5px;
+        padding-left: 15px;
+        border: 1px solid #c6c0c0;
+        border-bottom-width: 2px;
+        transition: all 0.3s ease;
+    }
+    h2{
+        color: #c6c0c0;
+    }
+
+
+
+  
+  

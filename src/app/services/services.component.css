@@ -1,0 +1,76 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@500&display=swap');
+*{
+    padding: 0;
+    margin: 0; 
+    font-family: 'Quicksand', sans-serif;
+   }
+body{
+    background: #fff;
+}
+.container{
+    position: relative;
+    width: 100%;  
+}
+.container .slides{
+    position: relative;
+    width: 500%;  height: 100vh;
+    animation: animate 10s infinite linear;
+}
+.container .slides .slide{
+    position: relative;
+    float: left;
+    width: 20%;  height: 100vh;
+}
+.container .slides .slide.slide1{
+   background: url(https://static.vecteezy.com/system/resources/previews/036/196/238/non_2x/ai-generated-cute-baby-boy-playing-doctor-with-stethoscope-and-toy-bear-baby-and-stethoscope-of-pediatrician-for-healthcare-consulting-ai-generated-free-photo.jpg);
+   background-size: cover;
+}
+.container .slides .slide.slide2{
+    background: url(https://midlandhealthcare.org/wp-content/uploads/2021/06/Cardiology-.jpg);
+    background-size: cover;
+}
+.container .slides .slide.slide3{
+    background: url(https://www.toppsychiatristkolkata.com/wp-content/uploads/2022/10/disease-anxiety-depression.jpeg);
+    background-size: cover;
+}
+.container .slides .slide.slide4{
+    background: url(https://www.goodlifehospitals.com/wp-content/uploads/2020/01/best-Nephrology-hospital-in-Hyderabad-.jpg);
+    background-size: cover;
+}
+
+.container .slides .slide .content{
+    position: absolute;
+    bottom: 50px;  left: 20px;  right: 20px;
+    background: rgba(255,255,255,.3);
+    padding: 20px 40px;
+    box-sizing: border-box;
+}
+@keyframes animate{
+    0%{
+        left: 0;
+    }
+    20%{
+        left: 0;
+    }
+    25%{
+        left: -100%;
+    }
+    45%{
+        left: -100%;
+    }
+    50%{
+        left: -200%;
+    }
+    70%{
+        left: -200%;
+    }
+    75%{
+        left: -300%;
+    }
+    95%{
+        left: -300%;
+    }
+    100%{
+        left: -400%;
+    }
+}
